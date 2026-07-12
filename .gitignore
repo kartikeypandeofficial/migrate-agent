@@ -1,0 +1,22 @@
+# ── DATA GUARD (day-1 rule): only scrubbed lookalike code lives here. ──
+# Nothing SEI/Harman/client-proprietary is ever committed to this repo.
+# Secrets live in .env (ignored); a .env.example gets committed instead.
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# IDE / OS noise
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
